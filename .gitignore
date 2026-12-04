@@ -8,3 +8,6 @@
 /references
 local-ci-evidence.json
 /test_data/
+
+# Beads runtime lock (bd)
+*.gate.lock*
